@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lash Studio - Bellezza e Sguardo</title>
+    <style>
+        :root { --pink: #f8e1e7; --gold: #d4af37; --dark: #333; }
+        body { font-family: 'Playfair Display', serif; margin: 0; color: var(--dark); background: #fff; }
+        
+        /* Header & Hero */
+        header { background: var(--pink); padding: 40px 20px; text-align: center; border-bottom: 3px solid var(--gold); }
+        .hero { padding: 60px 20px; text-align: center; background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), url('https://images.unsplash.com'); background-size: cover; }
+        
+        /* Servizi */
+        .services { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; padding: 50px 20px; }
+        .card { border: 1px solid var(--pink); padding: 20px; width: 250px; text-align: center; transition: 0.3s; border-radius: 10px; }
+        .card:hover { border-color: var(--gold); transform: translateY(-5px); }
+        
+        /* Immagini Placeholder */
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; padding: 20px; }
+        .gallery img { width: 100%; border-radius: 8px; border: 2px solid var(--pink); }
+
+        /* Bottoni */
+        .btn { background: var(--gold); color: white; padding: 12px 25px; text-decoration: none; border-radius: 25px; font-weight: bold; display: inline-block; margin-top: 20px; }
+        footer { background: var(--dark); color: white; text-align: center; padding: 30px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>LASH STUDIO LUXURY</h1>
+        <p>Valorizza il tuo sguardo con le nostre extension</p>
+    </header>
+
+    <section class="hero">
+        <h2>Sguardo Magnetico, Ogni Giorno</h2>
+        <p>Trattamenti professionali per ciglia lunghe, folte e naturali.</p>
+        <a href="#contatti" class="btn">Prenota Ora</a>
+    </section>
+
+    <main>
+        <h2 style="text-align:center; margin-top:40px;">I Nostri Trattamenti</h2>
+        <section class="services">
+            <div class="card">
+                <h3>One to One</h3>
+                <p>Per un effetto mascara naturale e definito.</p>
+            </div>
+            <div class="card">
+                <h3>Volume Russo</h3>
+                <p>Per ciglia extra folte e un effetto wow.</p>
+            </div>
+            <div class="card">
+                <h3>Laminazione</h3>
+                <p>Cura e curvatura delle tue ciglia naturali.</p>
+            </div>
+        </section>
+
+        <h2 style="text-align:center;">I Nostri Lavori</h2>
+        <div class="gallery">
+            <img src="https://images.unsplash.com" alt="Lash 1">
+            <img src="https://images.unsplash.com" alt="Lash 2">
+            <img src="https://images.unsplash.com" alt="Lash 3">
+        </div>
+    </main>
+
+    <footer id="contatti">
+        <p>Via della Bellezza 12, Milano</p>
+        <p>Tel: +39 012 3456789 | Instagram: @LashStudioLuxury</p>
+        <p>&copy; 2026 Lash Studio - Tutti i diritti riservati</p>
+    </footer>
+
+</body>
+</html>
